@@ -12,7 +12,7 @@
     "description": "Epic Games Store 限时免费 | 2026-12-03 ~ 2026-12-10",
     "tags": [],
     "discovered_at": "2026-12-02T13:08:40.006247+08:00",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -31,7 +31,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -50,7 +50,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -69,7 +69,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -88,7 +88,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -107,7 +107,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -126,7 +126,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -145,7 +145,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -164,7 +164,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -183,7 +183,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -221,7 +221,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -240,7 +240,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -259,7 +259,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -297,7 +297,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -316,7 +316,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -335,7 +335,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -373,7 +373,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -415,6 +415,82 @@
     "status": "active"
   },
   {
+    "id": "itch-io-primordium-560ba6b4f5",
+    "title": "[itch.io] Primordium（限免）",
+    "category": "games",
+    "source_url": "https://akinjigames.itch.io/primordium",
+    "claim_url": "https://akinjigames.itch.io/primordium",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Primordium",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-requiem-b2dd6f1544",
+    "title": "[itch.io] Requiem（限免）",
+    "category": "games",
+    "source_url": "https://enkida-iva.itch.io/requiem",
+    "claim_url": "https://enkida-iva.itch.io/requiem",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Requiem",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-a-monsters-expedition-374a943574",
+    "title": "[itch.io] A Monsters Expedition（限免）",
+    "category": "games",
+    "source_url": "https://draknek.itch.io/a-monsters-expedition",
+    "claim_url": "https://draknek.itch.io/a-monsters-expedition",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: A Monsters Expedition",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-drain-the-lake-with-a-8bda39c151",
+    "title": "[itch.io] Drain The Lake With A Spoon（限免）",
+    "category": "games",
+    "source_url": "https://barhe.itch.io/drain-the-lake-with-a-spoon",
+    "claim_url": "https://barhe.itch.io/drain-the-lake-with-a-spoon",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Drain The Lake With A Spoon",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "status": "active"
+  },
+  {
     "id": "epic-terrascape-f2be507133",
     "title": "Epic 免费游戏: TerraScape",
     "category": "games",
@@ -427,7 +503,7 @@
     "description": "Epic Games Store 限时免费 | 2026-11-21 ~ 2026-12-21",
     "tags": [],
     "discovered_at": "2026-11-15T11:43:20.180279+08:00",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-07",
     "status": "active"
   },
   {
@@ -577,7 +653,7 @@
     "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
     "tags": [],
     "discovered_at": "2026-10-19T11:17:11.082882+08:00",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-07",
     "status": "upcoming"
   },
   {
