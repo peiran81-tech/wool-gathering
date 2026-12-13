@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T21:39:09.019808+08:00",
-  "today": "2026-12-13",
+  "generated_at": "2026-12-14T00:39:51.170231+08:00",
+  "today": "2026-12-14",
   "repository": "peiran81-tech/wool-gathering",
-  "total": 157,
+  "total": 134,
   "by_category": {
     "ai": {
       "total": 45,
@@ -17,14 +17,14 @@
       "ended": 0
     },
     "drive": {
-      "total": 12,
-      "active": 12,
+      "total": 10,
+      "active": 10,
       "upcoming": 0,
       "ended": 0
     },
     "games": {
-      "total": 45,
-      "active": 45,
+      "total": 24,
+      "active": 24,
       "upcoming": 0,
       "ended": 0
     },
