@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-07",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -577,6 +577,63 @@
     ],
     "discovered_at": "2026-12-07",
     "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "windows-macos-wsm-mac-065ffbbea1",
+    "title": "Windows 直接跑 macOS 软件！开源免费 WSM 子系统 (不用买 Mac / 不折腾黑苹果)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/wsm.html",
+    "claim_url": "https://www.iplaysoft.com/wsm.html",
+    "start_date": "2026-12-18",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "icloud-iphone-nas-iphone-back-3aa682a1bd",
+    "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/iphone-backup-for-qnap/",
+    "claim_url": "https://www.appinn.com/iphone-backup-for-qnap/",
+    "start_date": "2026-12-18",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "tailremote-500kb-tailscale-120-660ca2e66e",
+    "title": "TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/tailremote/",
+    "claim_url": "https://www.appinn.com/tailremote/",
+    "start_date": "2026-12-18",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
     "status": "active"
   }
 ]
