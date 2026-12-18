@@ -16,6 +16,38 @@
     "status": "active"
   },
   {
+    "id": "epic-2-c44c4e8654",
+    "title": "Epic 免费游戏: 《幽灵行者 2》",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-07",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
+    "tags": [],
+    "discovered_at": "2026-10-19T11:17:11.082882+08:00",
+    "last_seen": "2026-12-07",
+    "status": "active"
+  },
+  {
+    "id": "epic-bread-and-fred-288ff839ce",
+    "title": "Epic 免费游戏: Bread and Fred",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-07",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
+    "tags": [],
+    "discovered_at": "2026-11-24T13:18:45.211585+08:00",
+    "last_seen": "2026-12-03",
+    "status": "active"
+  },
+  {
     "id": "bug-lv-10-steam-steam-steam-10-fde4953f58",
     "title": "bug\n\nLv.10\nSteam尖叫游戏节开启！凌晨折扣发力，上百款史低游戏盘点\n✅ 等等党狂喜！Steam折扣持续加码｜今日折扣精选盘点🔥 Steam尖叫游戏节10.27-11.3已经等不及开玩的朋",
     "category": "games",
@@ -147,38 +179,6 @@
     ],
     "discovered_at": "2026-11-18T00:00:00.000000+08:00",
     "last_seen": "2026-11-18",
-    "status": "active"
-  },
-  {
-    "id": "epic-2-c44c4e8654",
-    "title": "Epic 免费游戏: 《幽灵行者 2》",
-    "category": "games",
-    "source_url": "https://store.epicgames.com/zh-CN/free-games",
-    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
-    "start_date": "2026-12-10",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
-    "tags": [],
-    "discovered_at": "2026-10-19T11:17:11.082882+08:00",
-    "last_seen": "2026-12-07",
-    "status": "active"
-  },
-  {
-    "id": "epic-bread-and-fred-288ff839ce",
-    "title": "Epic 免费游戏: Bread and Fred",
-    "category": "games",
-    "source_url": "https://store.epicgames.com/zh-CN/free-games",
-    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
-    "start_date": "2026-12-10",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
-    "tags": [],
-    "discovered_at": "2026-11-24T13:18:45.211585+08:00",
-    "last_seen": "2026-12-03",
     "status": "active"
   }
 ]
