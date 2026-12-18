@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T00:58:15.201899+08:00",
+  "generated_at": "2026-12-18T16:45:04.685701+08:00",
   "today": "2026-12-18",
   "repository": "peiran81-tech/wool-gathering",
-  "total": 118,
+  "total": 123,
   "by_category": {
     "ai": {
-      "total": 44,
-      "active": 44,
+      "total": 46,
+      "active": 46,
       "upcoming": 0,
       "ended": 0
     },
     "open-source": {
-      "total": 30,
-      "active": 30,
+      "total": 33,
+      "active": 33,
       "upcoming": 0,
       "ended": 0
     },
