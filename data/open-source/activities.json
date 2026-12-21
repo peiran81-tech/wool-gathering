@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-07",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -614,7 +614,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -633,7 +633,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -652,7 +652,64 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "id": "100mbps-7c4a103385",
+    "title": "「大家都在用清华、中科大源」：重庆邮电大学开源镜像站面临停摆，出口带宽已被限制至 100Mbps",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/cqupt-mirror-shutdown-crisis/",
+    "claim_url": "https://www.appinn.com/cqupt-mirror-shutdown-crisis/",
+    "start_date": "2026-12-21",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "id": "aria2-motrix-2-7-1-ai-8e0bacf141",
+    "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/motrix-2-7-1/",
+    "claim_url": "https://www.appinn.com/motrix-2-7-1/",
+    "start_date": "2026-12-21",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "id": "strata-0-2-18-220b-hy4-flash-6-d6aaca2993",
+    "title": "Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/strata-0-2-18/",
+    "claim_url": "https://www.appinn.com/strata-0-2-18/",
+    "start_date": "2026-12-21",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
     "status": "active"
   }
 ]
