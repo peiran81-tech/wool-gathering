@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -519,7 +519,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -538,7 +538,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-07",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -710,6 +710,120 @@
     ],
     "discovered_at": "2026-12-21",
     "last_seen": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "id": "rustyfiles-10-508f3d0cde",
+    "title": "Rustyfiles - 速度吊打系统自带的开源文件管理器！飞快不卡顿、提升10倍+",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/rustyfiles.html",
+    "claim_url": "https://www.iplaysoft.com/rustyfiles.html",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "viewrs-windows-rust-16mb-win-m-38e7dd6691",
+    "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/viewrs/",
+    "claim_url": "https://www.appinn.com/viewrs/",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "utm-mac-f038e048c8",
+    "title": "还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/getutm-app/",
+    "claim_url": "https://www.appinn.com/getutm-app/",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "docker-container-1-8-0-5c0ddb2783",
+    "title": "苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/apple-container-1-8-0/",
+    "claim_url": "https://www.appinn.com/apple-container-1-8-0/",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "13-openwrt-9-8-ffa8d4369a",
+    "title": "潜伏 13 年：开源路由器系统 OpenWrt 曝出 9.8 分严重漏洞，无需密码即可控制路由器，请尽快升级",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/",
+    "claim_url": "https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "rayfish-tailscale-easytier-39c39a8bbb",
+    "title": "无中心服务器的开源组网工具 Rayfish，挑战 Tailscale、EasyTier",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/rayfish/",
+    "claim_url": "https://www.appinn.com/rayfish/",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
     "status": "active"
   }
 ]
