@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1746" viewBox="0 0 940 1746" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
-<rect width="940" height="1746" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1886" viewBox="0 0 940 1886" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="940" height="1886" fill="#ffffff"/>
 <text x="20" y="28" font-size="16" font-weight="600" fill="#24292f">📅 活动时间轴（2027年1月）</text>
-<text x="20" y="48" font-size="11" fill="#6e7681">更新于 2027-01-01 · 有时间限制活动 55 条，开源工具 43 条不显示 · 红线 = 今天 · 超一个月顶满</text>
+<text x="20" y="48" font-size="11" fill="#6e7681">更新于 2027-01-01 · 有时间限制活动 60 条，开源工具 43 条不显示 · 红线 = 今天 · 超一个月顶满</text>
 <line x1="250" y1="76" x2="920" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <line x1="250.0" y1="72" x2="250.0" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <text x="250.0" y="68" font-size="9" fill="#6e7681" text-anchor="middle">12-31</text>
@@ -17,7 +17,7 @@
 <text x="794.375" y="68" font-size="9" fill="#6e7681" text-anchor="middle">01-26</text>
 <line x1="920.0" y1="72" x2="920.0" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <text x="920.0" y="68" font-size="9" fill="#6e7681" text-anchor="middle">02-01</text>
-<line x1="270.9375" y1="74" x2="270.9375" y2="1680" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/>
+<line x1="270.9375" y1="74" x2="270.9375" y2="1820" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/>
 <text x="270.9375" y="70" font-size="9" fill="#ef4444" text-anchor="middle" font-weight="600">今天</text>
 <rect x="10" y="84" width="920" height="20" rx="4" fill="#f97316" opacity="0.12"/>
 <text x="20" y="98" font-size="13" font-weight="600" fill="#f97316">AI / 云服务（26 条）</text>
@@ -178,7 +178,7 @@
 <rect x="250" y="815" width="114.57000000000002" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
 <text x="585.0" y="827.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 364 天</text>
 <rect x="10" y="838" width="920" height="20" rx="4" fill="#22c55e" opacity="0.12"/>
-<text x="20" y="852" font-size="13" font-weight="600" fill="#22c55e">游戏喜加一（29 条）</text>
+<text x="20" y="852" font-size="13" font-weight="600" fill="#22c55e">游戏喜加一（34 条）</text>
 <line x1="10" y1="892" x2="930" y2="892" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="878" r="3" fill="#22c55e"/>
 <text x="24" y="882" font-size="12" fill="#24292f">🟢 [Epic Game Store] The Seven…</text>
@@ -353,14 +353,44 @@
 <rect x="250" y="1653" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
 <rect x="250" y="1653" width="116.2240625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
 <text x="323.28125" y="1665.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 6 天</text>
-<rect x="250" y="1688" width="14" height="10" rx="2" fill="#f97316"/><text x="270" y="1697" font-size="10" fill="#24292f">AI / 云服务</text>
-<rect x="345" y="1688" width="14" height="10" rx="2" fill="#eab308"/><text x="365" y="1697" font-size="10" fill="#24292f">购物</text>
-<rect x="405" y="1688" width="14" height="10" rx="2" fill="#ec4899"/><text x="425" y="1697" font-size="10" fill="#24292f">视频会员</text>
-<rect x="480" y="1688" width="14" height="10" rx="2" fill="#f43f5e"/><text x="500" y="1697" font-size="10" fill="#24292f">网盘</text>
-<rect x="540" y="1688" width="14" height="10" rx="2" fill="#14b8a6"/><text x="560" y="1697" font-size="10" fill="#24292f">开车</text>
-<rect x="600" y="1688" width="14" height="10" rx="2" fill="#22c55e"/><text x="620" y="1697" font-size="10" fill="#24292f">游戏</text>
-<rect x="660" y="1688" width="14" height="10" rx="2" fill="#8b5cf6"/><text x="680" y="1697" font-size="10" fill="#24292f">游戏打折</text>
-<rect x="745" y="1688" width="14" height="10" rx="2" fill="none" stroke="#888" stroke-dasharray="3,2"/><text x="765" y="1697" font-size="10" fill="#24292f">未开始</text>
-<line x1="835" y1="1686" x2="835" y2="1700" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/><text x="843" y="1697" font-size="10" fill="#24292f">今天</text>
-<text x="20" y="1720" font-size="10" fill="#6e7681">另有 53 条活动缺少明确日期，未在时间轴显示（见下方表格）</text>
+<line x1="10" y1="1704" x2="930" y2="1704" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1690" r="3" fill="#22c55e"/>
+<text x="24" y="1694" font-size="12" fill="#24292f">🟢 [Epic Game Store] PAYDAY 3…</text>
+<rect x="270.9375" y="1681" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="270.9375" y="1681" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="344.21875" y="1693.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="1732" x2="930" y2="1732" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1718" r="3" fill="#22c55e"/>
+<text x="24" y="1722" font-size="12" fill="#24292f">🟢 [Epic Game Store] Two Skate…</text>
+<rect x="270.9375" y="1709" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="270.9375" y="1709" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="344.21875" y="1721.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="1760" x2="930" y2="1760" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1746" r="3" fill="#22c55e"/>
+<text x="24" y="1750" font-size="12" fill="#24292f">🟢 [Epic Game Store] courier-o…</text>
+<rect x="270.9375" y="1737" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="270.9375" y="1737" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="344.21875" y="1749.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="1788" x2="930" y2="1788" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1774" r="3" fill="#22c55e"/>
+<text x="24" y="1778" font-size="12" fill="#24292f">🟢 [itch.io] Ragbox（限免）</text>
+<rect x="270.9375" y="1765" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="270.9375" y="1765" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="344.21875" y="1777.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="1816" x2="930" y2="1816" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1802" r="3" fill="#22c55e"/>
+<text x="24" y="1806" font-size="12" fill="#24292f">🟢 [itch.io] Glory Hunters（限…</text>
+<rect x="270.9375" y="1793" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="270.9375" y="1793" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="344.21875" y="1805.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<rect x="250" y="1828" width="14" height="10" rx="2" fill="#f97316"/><text x="270" y="1837" font-size="10" fill="#24292f">AI / 云服务</text>
+<rect x="345" y="1828" width="14" height="10" rx="2" fill="#eab308"/><text x="365" y="1837" font-size="10" fill="#24292f">购物</text>
+<rect x="405" y="1828" width="14" height="10" rx="2" fill="#ec4899"/><text x="425" y="1837" font-size="10" fill="#24292f">视频会员</text>
+<rect x="480" y="1828" width="14" height="10" rx="2" fill="#f43f5e"/><text x="500" y="1837" font-size="10" fill="#24292f">网盘</text>
+<rect x="540" y="1828" width="14" height="10" rx="2" fill="#14b8a6"/><text x="560" y="1837" font-size="10" fill="#24292f">开车</text>
+<rect x="600" y="1828" width="14" height="10" rx="2" fill="#22c55e"/><text x="620" y="1837" font-size="10" fill="#24292f">游戏</text>
+<rect x="660" y="1828" width="14" height="10" rx="2" fill="#8b5cf6"/><text x="680" y="1837" font-size="10" fill="#24292f">游戏打折</text>
+<rect x="745" y="1828" width="14" height="10" rx="2" fill="none" stroke="#888" stroke-dasharray="3,2"/><text x="765" y="1837" font-size="10" fill="#24292f">未开始</text>
+<line x1="835" y1="1826" x2="835" y2="1840" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/><text x="843" y="1837" font-size="10" fill="#24292f">今天</text>
+<text x="20" y="1860" font-size="10" fill="#6e7681">另有 53 条活动缺少明确日期，未在时间轴显示（见下方表格）</text>
 </svg>
